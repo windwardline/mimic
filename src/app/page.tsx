@@ -37,6 +37,13 @@ export default function Home() {
             100% Private
           </div>
         </div>
+
+        <a
+          href="mailto:help@windwardline.com?subject=%5BMimic%5D%20Help"
+          className="inline-flex min-h-11 items-center px-3 text-sm text-stone-400 font-medium tracking-wide underline decoration-stone-600 underline-offset-4 transition-colors hover:text-amber-200"
+        >
+          Questions? Write to us
+        </a>
       </div>
     </main>
   );
